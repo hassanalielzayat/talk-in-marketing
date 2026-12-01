@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hassanalielzayat.github.io/talk-in-marketing/sitemap.xml

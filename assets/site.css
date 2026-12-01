@@ -1,0 +1,84 @@
+
+@font-face { font-family: "Cairo"; src: url("./fonts/Cairo-400.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cairo"; src: url("./fonts/Cairo-700.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cairo"; src: url("./fonts/Cairo-800.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #1e3942; }
+main.file-card { padding: 0 !important; max-width: none !important; background: #fff; }
+.kalam { --k-teal: #1e3942; --k-teal2: #16292f; --k-or: #e88712; --k-cream: #fff5e6; color: #1e3942; font-family: "Cairo", "Noto Sans Arabic", Tahoma, sans-serif; line-height: 1.7; overflow: hidden; }
+.kalam h1, .kalam h2, .kalam h3, .kalam p { margin: 0; font-family: inherit; letter-spacing: 0; }
+.kalam-hero { position: relative; background: var(--k-teal); color: #fff; padding: 56px 24px 64px; }
+.kalam-glow { position: absolute; inset: -20% -10% auto auto; width: 70%; height: 80%; background: radial-gradient(closest-side, rgba(232,135,18,.35), transparent); pointer-events: none; }
+.kalam-hero-in { position: relative; max-width: 1040px; margin: 0 auto; display: grid; gap: 36px; align-items: center; }
+.kalam-cover { width: 100%; height: auto; max-width: 360px; justify-self: center; border-radius: 28px; box-shadow: 0 30px 60px rgba(0,0,0,.45); transform: rotate(-2deg); animation: kalam-float 6s ease-in-out infinite; }
+.kalam-tag { display: inline-block; background: var(--k-or); color: #fff; font-weight: 700; font-size: 14px; padding: 2px 14px; border-radius: 4px; }
+.kalam-hero h1 { font-size: min(52px, calc((100vw - 48px) / 8.3)); white-space: nowrap; line-height: 1.15; font-weight: 800; margin: 16px 0 12px; }
+.kalam-hero p { font-size: 18px; color: #d6e3e6; max-width: 34em; }
+.kalam-eq { display: flex; align-items: center; gap: 4px; height: 44px; margin: 24px 0; }
+.kalam-eq i { width: 4px; height: 100%; background: var(--k-or); border-radius: 4px; transform-origin: center; animation: kalam-eq 1.1s ease-in-out infinite; }
+.kalam-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.kalam-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 2px solid currentColor; color: inherit; font-weight: 700; font-size: 16px; text-decoration: none; transition: transform .2s, background .2s; }
+.kalam-btn:hover { transform: translateY(-2px); }
+.kalam-hero .kalam-btn { color: #fff; }
+.kalam-btn-main { background: var(--k-or); border-color: var(--k-or); color: #fff !important; }
+.kalam-link { display: inline-block; margin-top: 18px; color: #ffd9a3; text-decoration: none; font-weight: 600; min-height: 44px; line-height: 44px; }
+.kalam-stats { display: grid; grid-template-columns: repeat(2, 1fr); background: var(--k-cream); }
+.kalam-stat { padding: 28px 20px; text-align: center; border: 1px solid rgba(30,57,66,.08); }
+.kalam-stat b { display: block; font-size: 40px; line-height: 1.1; color: var(--k-or); font-weight: 800; }
+.kalam-stat span { font-size: 14px; color: #3d5961; }
+.kalam-sec { max-width: 1040px; margin: 0 auto; padding: 64px 24px; }
+.kalam-eyebrow { color: var(--k-or); font-weight: 700; font-size: 14px; margin-bottom: 4px !important; }
+.kalam-sec h2, .kalam-final h2 { font-size: 34px; line-height: 1.3; font-weight: 800; margin-bottom: 28px; }
+.kalam-eps { display: grid; gap: 16px; }
+.kalam-ep { display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; padding: 22px; border-radius: 20px; background: var(--k-cream); color: inherit; text-decoration: none; transition: transform .25s, box-shadow .25s; }
+.kalam-ep:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(30,57,66,.15); }
+.kalam-ep-n { font-size: 44px; font-weight: 800; color: var(--k-or); line-height: 1; }
+.kalam-ep-guest { color: var(--k-or); font-weight: 700; font-size: 14px; }
+.kalam-ep h3 { font-size: 20px; line-height: 1.45; font-weight: 800; margin: 2px 0 8px; }
+.kalam-ep ul { margin: 0 0 10px; padding: 0 18px 0 0; font-size: 14px; color: #3d5961; }
+.kalam-ep-meta { font-size: 13px; color: #5b747b; }
+.kalam-play { width: 48px; height: 48px; border-radius: 50%; background: var(--k-teal); color: #fff; display: grid; place-items: center; font-size: 14px; }
+.kalam-dark { max-width: none; background: var(--k-teal); color: #fff; }
+.kalam-dark > * { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.kalam-bars { display: grid; gap: 12px; }
+.kalam-bar { display: grid; grid-template-columns: 76px 1fr 48px; gap: 12px; align-items: center; font-size: 15px; }
+.kalam-bar div { height: 14px; border-radius: 8px; background: rgba(255,255,255,.12); overflow: hidden; }
+.kalam-bar i { display: block; height: 100%; min-width: 6px; background: var(--k-or); border-radius: 8px; transform-origin: right; animation: kalam-grow 1.2s ease-out both; }
+.kalam-bar b { text-align: left; }
+.kalam-charts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 36px; }
+.kalam-chart { background: rgba(255,255,255,.08); border-radius: 16px; padding: 18px; display: grid; gap: 2px; }
+.kalam-chart b { font-size: 36px; color: var(--k-or); font-weight: 800; line-height: 1.1; }
+.kalam-chart span { font-weight: 700; font-size: 14px; }
+.kalam-chart em { font-style: normal; font-size: 13px; color: #b9ced3; }
+.kalam-small { margin-top: 14px !important; font-size: 13px; color: #b9ced3; }
+.kalam-host { display: grid; gap: 28px; align-items: center; }
+.kalam-host img { width: 100%; height: auto; max-width: 380px; justify-self: center; border-radius: 28px; filter: grayscale(1); }
+.kalam-host h2 { margin-bottom: 12px; }
+.kalam-host p:not(.kalam-eyebrow) { font-size: 17px; margin-bottom: 22px; color: #3d5961; }
+.kalam-host .kalam-btn { color: var(--k-teal); }
+.kalam-steps { display: grid; gap: 14px; }
+.kalam-step { border-top: 3px solid var(--k-or); padding-top: 14px; }
+.kalam-step b { color: var(--k-or); font-size: 14px; }
+.kalam-step h3 { font-size: 19px; font-weight: 800; margin: 2px 0 6px; }
+.kalam-step p { font-size: 15px; color: #3d5961; }
+.kalam-final { background: var(--k-teal2); color: #fff; text-align: center; padding: 72px 24px 28px; }
+.kalam-final h2 { margin-bottom: 10px; white-space: nowrap; font-size: clamp(20px, 7vw, 34px); }
+.kalam-final p { color: #c8d9dd; margin-bottom: 26px; }
+.kalam-foot { margin-top: 56px; font-size: 13px; color: #8fa9af; }
+@keyframes kalam-eq { 0%, 100% { transform: scaleY(.25); } 50% { transform: scaleY(1); } }
+@keyframes kalam-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes kalam-float { 0%, 100% { transform: rotate(-2deg) translateY(0); } 50% { transform: rotate(-2deg) translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .kalam * { animation: none !important; } }
+@media (min-width: 768px) {
+  .kalam-hero { padding: 88px 40px; }
+  .kalam-hero-in { grid-template-columns: 1.2fr 1fr; }
+  .kalam-hero h1 { font-size: 76px; white-space: normal; }
+  .kalam-stats { grid-template-columns: repeat(4, 1fr); }
+  .kalam-charts { grid-template-columns: repeat(4, 1fr); }
+  .kalam-host { grid-template-columns: 1fr 1.3fr; }
+  .kalam-steps { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .kalam-sec { padding: 88px 40px; }
+}
+@media (max-width: 380px) { .kalam-ep { grid-template-columns: auto 1fr; } .kalam-play { display: none; } }
+
+body{margin:0;background:#fff}
